@@ -71,3 +71,65 @@
   cursor: pointer;
   opacity: 0.5;
 }
+
+// Override Default Bootstrap Modal Styles
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(255, 255, 255, 0.9) !important;
+  backdrop-filter: blur(6px) !important;
+  display: grid;
+  place-items: center;
+  z-index: var(--z-modal);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity var(--dur-mid);
+  padding: rem(20);
+}
+
+.modal-backdrop.show {
+  opacity: 1 !important;
+}
+
+.modal.fade .modal-dialog {
+  box-shadow: rem(5) rem(5) rem(10) rgba(0, 0, 0, 0.5) !important;
+  inline-size: min(650px, 90vw) !important;
+  transform: translateY(24px) scale(0.96) !important;
+}
+
+.modal-content {
+  border-radius: 0;
+  padding: rem(20);
+  transition:
+    transform var(--dur-slow) var(--ease-liquid),
+    opacity var(--dur-slow);
+  opacity: 0;
+  overflow: hidden;
+  background: var(--bs-white);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  position: relative;
+}
+
+.modal-open .modal-content {
+  transform: translateY(0) scale(1);
+  opacity: 1;
+}
+
+.modal-header,
+.modal-title {
+  padding: 0;
+  margin: 0;
+}
+
+.modal-header {
+  text-align: center;
+  color: var(--bs-primary);
+  margin-block-end: rem(15);
+  font-weight: 500;
+  font-size: rem(40);
+  text-wrap: balance;
+}
+
+.modal-header .btn-close {
+  background-size: rem(16);
+}
