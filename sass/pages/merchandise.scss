@@ -1043,6 +1043,7 @@ div[data-merch-price-container] {
   .form-check-input.merchDisclaimer {
     order: -1;
     flex: 1 0 1em;
+    max-inline-size: 1em;
   }
 }
 

@@ -17,6 +17,11 @@
     overflow: clip;
     text-wrap: balance;
 
+    a {
+      color: var(--bs-white);
+      text-decoration: none;
+    }
+
     .promo-code {
       border: none;
       background: transparent;
