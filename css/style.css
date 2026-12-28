@@ -997,6 +997,7 @@ h2 {
   font-size: 1rem;
   line-height: 1.45;
   margin-block-start: 0.9375rem;
+  text-wrap: balance;
 }
 .callout.center {
   margin-inline: auto;
@@ -3666,6 +3667,16 @@ p.merchNumber {
   padding: 0.3125rem;
 }
 
+.merchDesc {
+  margin: 0;
+  margin-block-end: 0.9375rem;
+  padding: 0.625rem 0 1.25rem;
+  border-top: 0.0625rem solid var(--bs-gray-400);
+  border-bottom: 0.0625rem solid var(--bs-gray-400);
+  position: relative;
+  line-height: 1.6;
+}
+
 /***************************************
  ***************************************
  In the event that everything goes bad
@@ -3733,14 +3744,6 @@ p.merchNumber {
   .merchItem.col-xs-12 .merchInfo.col-sm-10.col-xs-12 .merchTitle {
     font-size: 1.25rem;
   }
-}
-.merchItem.col-xs-12 .merchInfo.col-sm-10.col-xs-12 .merchDesc {
-  margin: 0.9375rem auto;
-  padding: 0.625rem 0 1.25rem;
-  border-top: 0.0625rem solid #4d4d4d;
-  border-bottom: 0.0625rem solid #4d4d4d;
-  position: relative;
-  line-height: 1.6;
 }
 .merchItem.col-xs-12 p.merchItem,
 .merchItem.col-xs-12 p.merchPrice {

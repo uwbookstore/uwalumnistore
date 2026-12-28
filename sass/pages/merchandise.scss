@@ -326,6 +326,16 @@ p.merchNumber {
   }
 }
 
+.merchDesc {
+  margin: 0;
+  margin-block-end: rem(15);
+  padding: rem(10) 0 rem(20);
+  border-top: rem(1) solid var(--bs-gray-400);
+  border-bottom: rem(1) solid var(--bs-gray-400);
+  position: relative;
+  line-height: 1.6;
+}
+
 /***************************************
  ***************************************
  In the event that everything goes bad
@@ -391,15 +401,6 @@ p.merchNumber {
       @include breakpoint(medium) {
         font-size: rem(20);
       }
-    }
-
-    .merchDesc {
-      margin: rem(15) auto;
-      padding: rem(10) 0 rem(20);
-      border-top: rem(1) solid #4d4d4d;
-      border-bottom: rem(1) solid #4d4d4d;
-      position: relative;
-      line-height: 1.6;
     }
   }
 
